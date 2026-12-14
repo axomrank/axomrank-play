@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assamese and English typing test for Assam govt jobs | AxomRank</title>
+<meta name="description" content="Free Assamese and English typing test for the computer skill test in Assam government recruitment. Words per minute, accuracy and the words you got wrong.">
+<link rel="canonical" href="https://play.axomrank.com/typing/"><meta name="theme-color" content="#80151A">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="AxomRank"><meta property="og:title" content="Assamese and English typing test"><meta property="og:url" content="https://play.axomrank.com/typing/"><meta property="og:image" content="https://axomrank.com/og-home.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../axr-site.css"><link rel="stylesheet" href="typing.css">
+</head><body>
+<header class="topbar"><div class="wrap bar">
+<a class="brand" href="../"><picture><source srcset="../assets/brand/wordmark-ivory.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/wordmark-maroon.svg" alt="AxomRank" width="155" height="28"></picture><span>Play</span></a>
+<a class="btn small" href="https://app.axomrank.com/?utm_source=play&amp;utm_medium=nav">Open the app</a>
+</div></header>
+<main class="wrap">
+<section id="setup"><p class="eyebrow">Computer skill test · Practice</p>
+<h1>Assamese and English typing test</h1>
+<p class="lede" lang="as">অসমীয়া আৰু ইংৰাজী টাইপিঙৰ অনুশীলন কৰক।</p>
+<p class="lede">Many Assam government posts have a typing test in English and Assamese after the written exam. Practise here and see your speed, accuracy and the exact words you got wrong.</p>
+<div class="opts">
+<div><p class="lab">Language</p><div class="chips" role="group" aria-label="Language"><button class="chip" data-lang="en" aria-pressed="true">English</button><button class="chip" data-lang="as" aria-pressed="false" lang="as">অসমীয়া</button></div></div>
+<div><p class="lab">Time</p><div class="chips" role="group" aria-label="Time"><button class="chip" data-min="1" aria-pressed="false">1 min</button><button class="chip" data-min="2" aria-pressed="true">2 min</button><button class="chip" data-min="5" aria-pressed="false">5 min</button><button class="chip" data-min="10" aria-pressed="false">10 min</button></div></div>
+<div><p class="lab"><label for="psg">Passage</label></p><select id="psg"></select></div>
+</div>
+<p class="note small" id="asnote" hidden>Type with an Assamese keyboard: on a phone add Assamese in Gboard (or another Assamese keyboard); on a computer add the Assamese keyboard in your system settings. Use ৰ and ৱ, not the Bengali র and ব, because the test marks them as different letters.</p>
+<button class="btn" id="go">Start typing</button>
+<p class="small muted" id="best"></p></section>
+
+<section id="test" hidden>
+<div class="hud"><span id="clock">2:00</span><span id="live">0 WPM</span><button class="btn small plain" id="stop">Finish</button></div>
+<div class="passage" id="passage" aria-label="Passage to type"></div>
+<textarea id="input" rows="4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="Type the passage here" placeholder="The clock starts when you type the first letter"></textarea>
+</section>
+
+<section id="result" hidden><div class="card"><p class="eyebrow">Result</p>
+<div class="big"><div><b id="net">0</b><span>Net words per minute</span></div><div><b id="acc">0%</b><span>Accuracy</span></div><div><b id="gross">0</b><span>Words typed per minute</span></div><div><b id="errs">0</b><span>Wrong words</span></div></div>
+<p id="verdict"></p>
+<div class="row"><button class="btn" id="again">Try again</button><button class="btn plain" id="other">Change passage</button></div></div>
+<h2>Your mistakes</h2><p class="small muted">Each line shows what you typed, then the word in the passage.</p><ul id="mist" class="mist"></ul></section>
+
+<section class="how"><h2>How it is marked</h2>
+<p>Your typing is compared with the passage word by word. Net speed counts only correct words; gross speed counts every word you typed. A missing or extra space shifts the words after it, so a slipped space shows up as several mistakes, as it would on paper. Each recruiting board sets its own speed and error limits: check the notice for your post.</p></section>
+</main>
+<footer class="site"><div class="wrap"><div class="links"><a href="https://axomrank.com/">AxomRank home</a><a href="../">More games</a><a href="https://mock.axomrank.com/">Mock tests</a><a href="https://download.axomrank.com/">Free PDFs</a></div>
+<p>Scores stay on this device. AxomRank is not affiliated with any government body.</p></div></footer>
+<script src="passages.js"></script><script src="typing.js" defer></script>
+</body></html>

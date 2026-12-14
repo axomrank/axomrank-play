@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assam Districts Drill: map quiz for exams | AxomRank</title>
+<meta name="description" content="Learn all 35 districts of Assam on the map, with their headquarters. A free quiz for ADRE, APSC, Assam Police and TET aspirants.">
+<link rel="canonical" href="https://play.axomrank.com/districts/"><meta name="theme-color" content="#80151A">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<meta property="og:site_name" content="AxomRank"><meta property="og:title" content="Assam Districts Drill"><meta property="og:description" content="Can you find all 35 districts of Assam on the map?"><meta property="og:url" content="https://play.axomrank.com/districts/"><meta property="og:image" content="https://axomrank.com/og-home.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../axr-site.css"><link rel="stylesheet" href="districts.css">
+</head><body>
+<header class="topbar"><div class="wrap bar">
+<a class="brand" href="../"><picture><source srcset="../assets/brand/wordmark-ivory.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/wordmark-maroon.svg" alt="AxomRank" width="155" height="28"></picture><span>Play</span></a>
+<a class="btn small" href="https://app.axomrank.com/?utm_source=play&amp;utm_medium=nav">Open the app</a>
+</div></header>
+<main class="wrap">
+<section class="intro" id="intro"><p class="eyebrow">Geography · Map drill</p>
+<h1>Assam Districts Drill</h1>
+<p class="lede" lang="as">মানচিত্ৰত অসমৰ ৩৫খন জিলা চিনি লওক।</p>
+<p class="lede">Districts and their headquarters come up in almost every Assam exam. Learn all 35 on the map in a few minutes a day.</p>
+<div class="modes" role="group" aria-label="Game">
+<button class="mode on" data-mode="find" aria-pressed="true"><b>Find it</b><span>Tap the district on the map</span></button>
+<button class="mode" data-mode="name" aria-pressed="false"><b>Name it</b><span>Pick the highlighted district</span></button>
+<button class="mode" data-mode="hq" aria-pressed="false"><b>Headquarters</b><span>Pick the district's HQ</span></button>
+</div>
+<div class="row"><label class="small" for="len">Questions</label><select id="len"><option value="10">10</option><option value="35" selected>All 35</option></select>
+<button class="btn" id="start">Start</button></div>
+<p class="small muted" id="best"></p></section>
+
+<section class="game" id="game" hidden>
+<div class="hud"><span id="prog">1 / 35</span><span id="score">0 points</span><span id="clock">0:00</span></div>
+<p class="prompt" id="prompt" aria-live="polite"></p>
+<div class="mapbox"><svg id="map" role="img" aria-label="Map of Assam's districts"></svg></div>
+<div class="choices" id="choices"></div>
+<p class="feedback" id="fb" aria-live="polite"></p>
+<div class="row"><button class="btn plain small" id="zoom" aria-pressed="false">Zoom map</button><button class="btn plain small" id="quit">Stop</button></div>
+</section>
+
+<section class="done card" id="done" hidden><p class="eyebrow">Result</p><h2 id="res"></h2><p id="resd"></p>
+<div class="row"><button class="btn" id="again">Play again</button><a class="btn plain" href="https://mock.axomrank.com/">Try a geography mock</a></div>
+<h3>Review the ones you missed</h3><ul id="missed" class="missed"></ul></section>
+
+<section class="learn"><h2>All 35 districts and headquarters</h2>
+<p class="small muted">Tap a district on the map below to see its name. This map shows 35 districts, as in the AxomRank Assam maps data. Assam has created and merged districts several times (Bajali, Tamulpur, Biswanath and Hojai were merged back into their parent districts at the end of 2022), so check the latest government notification for the current list.</p>
+<div class="mapbox"><svg id="learnmap" role="img" aria-label="Map of Assam's districts for study"></svg></div>
+<p id="pick" class="feedback" aria-live="polite">Tap any district.</p>
+<div class="table"><table id="list"><thead><tr><th>District</th><th>Headquarters</th></tr></thead><tbody></tbody></table></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="links"><a href="https://axomrank.com/">AxomRank home</a><a href="https://app.axomrank.com/">App</a><a href="https://mock.axomrank.com/">Mock tests</a><a href="https://maps.axomrank.com/">Assam maps</a><a href="https://download.axomrank.com/">Free PDFs</a></div>
+<p>Map boundaries from the AxomRank <a href="https://maps.axomrank.com/">Assam maps</a> collection, simplified for phones; they are approximate. AxomRank is not affiliated with any government body.</p></div></footer>
+<script src="map.js"></script><script src="districts.js" defer></script>
+</body></html>

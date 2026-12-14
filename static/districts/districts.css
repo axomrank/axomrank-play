@@ -1,0 +1,22 @@
+.intro,.game,.done,.learn{padding-block:20px}.lede{font-size:17px;max-width:60ch;margin:8px 0}
+.modes{display:grid;gap:8px;margin:16px 0}
+.mode{text-align:left;padding:12px 14px;border:1.5px solid var(--hairline);border-radius:var(--radius);background:var(--surface-raised);color:var(--ink);font:inherit;cursor:pointer;display:grid}
+.mode span{font-size:14px;color:var(--ink-muted)}.mode.on{border-color:var(--brand-fill);box-shadow:inset 0 0 0 1px var(--brand-fill)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row select{width:auto}
+.hud{display:flex;justify-content:space-between;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink-muted);font-size:14px}
+.prompt{font-size:22px;font-weight:700;color:var(--brand-text);margin:10px 0;min-height:1.4em}
+.mapbox{background:var(--surface-raised);border:1px solid var(--hairline);border-radius:var(--radius-card);padding:8px;touch-action:manipulation}
+.mapbox svg{width:100%;height:auto;display:block}
+.mapbox path{fill:var(--surface);stroke:var(--ink-muted);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s}
+.mapbox path:hover{fill:var(--chip)}
+.mapbox path.hl{fill:var(--brand-fill)}.mapbox path.ok{fill:var(--success)}.mapbox path.bad{fill:var(--danger)}.mapbox path.show{fill:var(--accent)}
+.mapbox path.done{fill:color-mix(in srgb,var(--success) 35%,var(--surface))}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.choices button{min-height:48px;padding:8px;border:1.5px solid var(--hairline);border-radius:var(--radius);background:var(--surface-raised);color:var(--ink);font:600 15px/1.3 var(--font-sans);cursor:pointer}
+.choices button.ok{background:var(--success);border-color:var(--success);color:#fff}.choices button.bad{background:var(--danger);border-color:var(--danger);color:#fff}
+.feedback{min-height:1.6em;font-weight:600;margin:8px 0}
+.missed{padding-left:20px}.missed li{margin:4px 0}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin-top:12px}td,th{padding:7px 8px;border-bottom:1px solid var(--hairline);text-align:left}th{color:var(--brand-text)}
+@media (min-width:720px){.modes{grid-template-columns:repeat(3,1fr)}.choices{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:400px){.brand span{display:none}}.topbar .btn{white-space:nowrap}
+.mapbox{overflow:auto;max-height:70vh}.mapbox.big svg{width:220%}
