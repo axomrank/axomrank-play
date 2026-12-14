@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#80151A"><link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="AxomRank"><meta property="og:image" content="https://axomrank.com/og-home.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../axr-site.css"><link rel="stylesheet" href="../tools.css">
+<title>Should I guess? Negative marking and age eligibility calculator | AxomRank</title>
+<meta name="description" content="Free calculators for Assam exams: whether guessing pays under negative marking, and your exact age on the cutoff date with category relaxation.">
+<link rel="canonical" href="https://play.axomrank.com/calc/"><meta property="og:title" content="Should I guess? and age calculator | AxomRank"></head><body><header class="topbar"><div class="wrap bar"><a class="brand" href="../"><picture><source srcset="../assets/brand/wordmark-ivory.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/wordmark-maroon.svg" alt="AxomRank" width="155" height="28"></picture><span>Play</span></a><a class="btn small" href="https://app.axomrank.com/?utm_source=play&amp;utm_medium=nav">Open the app</a></div></header>
+<main class="wrap">
+<section><p class="eyebrow">Calculators</p><h1>Should I guess?</h1>
+<p class="lede" lang="as">ঋণাত্মক নম্বৰ থাকিলে অনুমান কৰি উত্তৰ দিয়া উচিত নে?</p>
+<p class="lede">Set your exam's marking and how many options you can rule out. The calculator shows what a guess is worth on average.</p>
+<div class="form"><label>Marks for a right answer<input type="number" id="m" value="1" step="0.25" min="0.25"></label>
+<label>Marks cut for a wrong answer<select id="n"><option value="0">No negative marking</option><option value="0.25" selected>0.25 (one quarter)</option><option value="0.3333">One third</option><option value="0.5">0.5 (half)</option><option value="1">1 (a full mark)</option></select></label>
+<label>Options per question<select id="k"><option>4</option><option>5</option></select></label>
+<label>Options you can rule out for sure<select id="e"><option value="0">None</option><option value="1">1</option><option value="2">2</option></select></label></div>
+<div class="card" style="margin-top:14px"><p class="big" id="verdict"></p><p id="why"></p></div>
+<p class="note">The cut for a wrong answer differs from exam to exam and year to year. Check the advertisement or the instructions on your question paper.</p></section>
+<section><h2>Am I the right age?</h2><p class="lede" lang="as">কাট-অফ তাৰিখত মোৰ বয়স কিমান?</p>
+<div class="form"><label>Your date of birth<input type="date" id="dob"></label>
+<label>Age counted on (cutoff date in the advertisement)<input type="date" id="cut"></label>
+<div class="row"><label style="flex:1">Minimum age<input type="number" id="min" value="18" min="14" max="40"></label><label style="flex:1">Maximum age<input type="number" id="max" value="40" min="18" max="60"></label></div>
+<label>Category<select id="cat"><option value="0">General (UR)</option><option value="3">OBC / MOBC (+3 years)</option><option value="5">SC / ST(P) / ST(H) (+5 years)</option></select></label>
+<label style="display:flex;gap:8px;align-items:center;font-weight:600"><input type="checkbox" id="pwd"> Person with a benchmark disability (+10 years)</label></div>
+<div class="card" style="margin-top:14px"><p class="big" id="age"></p><p id="elig"></p></div>
+<p class="note">These are the usual Assam government relaxations. Each advertisement sets its own limits, cutoff date and any extra relaxation (for example ex-servicemen), and that is what counts. Nothing you type leaves your phone.</p></section>
+</main><footer class="site"><div class="wrap"><div class="links"><a href="https://axomrank.com/">AxomRank home</a><a href="../">More games</a><a href="https://mock.axomrank.com/">Mock tests</a><a href="https://download.axomrank.com/ebooks/">Free ebooks</a></div><p>Your scores stay on this device. AxomRank is not affiliated with any government body.</p></div></footer><script src="calc.js" defer></script></body></html>
