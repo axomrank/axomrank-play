@@ -1,0 +1,11 @@
+.lab{font-weight:700;font-size:14px;margin:14px 0 6px}
+.mapbox .base{fill:var(--surface);stroke:var(--hairline);stroke-width:1;vector-effect:non-scaling-stroke;pointer-events:none}
+.mapbox .ln{fill:none;stroke:#3f7fb5;stroke-width:2.2;vector-effect:non-scaling-stroke;pointer-events:none}
+.mapbox .hit{fill:none;stroke:transparent;stroke-width:16;vector-effect:non-scaling-stroke;cursor:pointer;pointer-events:stroke}
+.mapbox .pt{fill:var(--accent);stroke:var(--surface);stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}
+.mapbox .phit{fill:transparent;cursor:pointer}
+.mapbox g.hl .ln{stroke:var(--brand-fill);stroke-width:5}.mapbox g.hl .pt{fill:var(--brand-fill);r:11}
+.mapbox g.ok .ln{stroke:var(--success);stroke-width:5}.mapbox g.ok .pt{fill:var(--success);r:11}
+.mapbox g.bad .ln{stroke:var(--danger);stroke-width:5}.mapbox g.bad .pt{fill:var(--danger);r:11}
+.mapbox g.show .ln{stroke:var(--brand-fill);stroke-width:6}.mapbox g.show .pt{fill:var(--brand-fill);r:12}
+.mapbox g:hover .ln{stroke-width:4}

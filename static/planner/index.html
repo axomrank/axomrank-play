@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#80151A"><link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml"><meta property="og:site_name" content="AxomRank"><meta property="og:image" content="https://axomrank.com/og-home.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../axr-site.css"><link rel="stylesheet" href="../tools.css">
+<title>What should I study? Exam study planner from real PYQs | AxomRank</title>
+<meta name="description" content="A free day-by-day study plan for ADRE, APSC CCE, Assam Police, TET and other Assam exams, ranked by how often each topic appears in real previous-year papers.">
+<link rel="canonical" href="https://play.axomrank.com/planner/"><meta property="og:title" content="What should I study? AxomRank study planner">
+</head><body><header class="topbar"><div class="wrap bar"><a class="brand" href="../"><picture><source srcset="../assets/brand/wordmark-ivory.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/wordmark-maroon.svg" alt="AxomRank" width="155" height="28"></picture><span>Play</span></a><a class="btn small" href="https://app.axomrank.com/?utm_source=play&amp;utm_medium=nav">Open the app</a></div></header>
+<main class="wrap">
+<section><p class="eyebrow">Study planner</p><h1>What should I study?</h1>
+<p class="lede" lang="as">কি পঢ়িম? প্ৰকৃত প্ৰশ্নকাকতৰ ভিত্তিত দৈনিক পৰিকল্পনা।</p>
+<p class="lede">Pick your exam and the days you have left. You get a day-by-day plan that puts first the topics asked most often in real papers, with weekly mock tests and revision days at the end.</p>
+<div class="form noprint">
+<label>Exam<select id="fam"></select></label>
+<label>Days until the exam<input type="number" id="days" min="7" max="365" value="60"></label>
+<label>Hours a day<select id="hrs"><option value="1">1 hour</option><option value="2">2 hours</option><option value="3" selected>3 hours</option><option value="4">4 hours</option><option value="6">6 hours or more</option></select></label>
+<button class="btn" id="make">Make my plan</button></div></section>
+<section id="out" hidden>
+<p class="note" id="basis"></p>
+<h2>Where the marks come from</h2><div class="bars" id="bars"></div>
+<div class="row noprint"><h2 style="flex:1">Your plan</h2><button class="btn small plain" onclick="print()">Save as PDF</button></div>
+<p class="small muted" id="prog"></p>
+<ol class="days" id="plan"></ol></section>
+</main><footer class="site"><div class="wrap"><div class="links"><a href="https://axomrank.com/">AxomRank home</a><a href="../">More games</a><a href="https://mock.axomrank.com/">Mock tests</a><a href="https://download.axomrank.com/ebooks/">Free ebooks</a><a href="https://pyq.axomrank.com/dashboard/">PYQ dashboard</a></div><p>Built from the AxomRank previous-year question bank. Your progress stays on this device. AxomRank is not affiliated with any government body.</p></div></footer>
+<script src="planner-data.js"></script><script src="planner.js" defer></script></body></html>

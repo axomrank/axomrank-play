@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Map Master: Assam rivers, national parks, temples and refineries quiz | AxomRank</title>
+<meta name="description" content="Free map quizzes for Assam exams: find the rivers, national parks, historic temples and oil refineries of Assam on the map.">
+<link rel="canonical" href="https://play.axomrank.com/mapmaster/"><meta name="theme-color" content="#80151A"><link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="AxomRank"><meta property="og:title" content="Map Master: Assam map quizzes"><meta property="og:image" content="https://axomrank.com/og-home.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../axr-site.css"><link rel="stylesheet" href="../districts/districts.css"><link rel="stylesheet" href="mapmaster.css">
+</head><body>
+<header class="topbar"><div class="wrap bar"><a class="brand" href="../"><picture><source srcset="../assets/brand/wordmark-ivory.svg" media="(prefers-color-scheme: dark)"><img src="../assets/brand/wordmark-maroon.svg" alt="AxomRank" width="155" height="28"></picture><span>Play</span></a><a class="btn small" href="https://app.axomrank.com/?utm_source=play&amp;utm_medium=nav">Open the app</a></div></header>
+<main class="wrap">
+<section class="intro" id="intro"><p class="eyebrow">Geography · Map Master</p><h1>Map Master</h1>
+<p class="lede" lang="as">মানচিত্ৰত অসমৰ নদী, উদ্যান, মন্দিৰ আৰু শোধনাগাৰ চিনি লওক।</p>
+<p class="lede">Rivers, national parks, temples and refineries come up again and again in Assam exams. Find them on the map until you know them by heart.</p>
+<p class="lab">Pack</p><div class="chips" id="packs" role="group" aria-label="Pack"></div>
+<p class="lab">Game</p><div class="chips" role="group" aria-label="Game"><button class="chip" data-mode="find" aria-pressed="true">Find it on the map</button><button class="chip" data-mode="name" aria-pressed="false">Name it</button></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="start">Start</button></div>
+<p class="small muted" id="best"></p></section>
+<section class="game" id="game" hidden>
+<div class="hud"><span id="prog"></span><span id="score"></span><span id="clock">0:00</span></div>
+<p class="prompt" id="prompt" aria-live="polite"></p>
+<div class="mapbox"><svg id="map" role="img" aria-label="Map of Assam"></svg></div>
+<div class="choices" id="choices"></div><p class="feedback" id="fb" aria-live="polite"></p>
+<div class="row"><button class="btn plain small" id="zoom">Zoom map</button><button class="btn plain small" id="quit">Stop</button></div></section>
+<section class="done card" id="done" hidden><p class="eyebrow">Result</p><h2 id="res"></h2><p id="resd"></p>
+<div class="row"><button class="btn" id="again">Play again</button><a class="btn plain" href="../districts/">Districts Drill</a></div><h3>Review the ones you missed</h3><ul id="missed" class="missed"></ul></section>
+<section class="learn"><h2 id="lt">Study the map</h2><p class="small muted" id="lnote"></p>
+<div class="mapbox"><svg id="learnmap" role="img" aria-label="Study map"></svg></div><p id="pick" class="feedback" aria-live="polite">Tap anything on the map.</p>
+<div class="table"><table><thead><tr><th>Name</th><th>Where / note</th></tr></thead><tbody id="list"></tbody></table></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="links"><a href="https://axomrank.com/">AxomRank home</a><a href="../">More games</a><a href="https://maps.axomrank.com/">Assam maps</a><a href="https://mock.axomrank.com/">Mock tests</a></div>
+<p>Rivers, temples, refineries and district outlines come from the AxomRank <a href="https://maps.axomrank.com/">Assam maps</a> collection, simplified for phones. National park positions are approximate. AxomRank is not affiliated with any government body.</p></div></footer>
+<script src="map.js"></script><script src="mapmaster.js" defer></script></body></html>
